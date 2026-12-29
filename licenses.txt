@@ -228,3 +228,10 @@ Voices
 
 All voices in the game are synthetic. They were generated with Qwen3-TTS
 (Copyright Alibaba Cloud, Apache License 2.0). The model itself is not included.
+
+======================================================================
+Music
+======================================================================
+
+All music in the game is original and synthesized from code. No samples or
+third-party recordings are used.

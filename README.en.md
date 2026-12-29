@@ -2,7 +2,7 @@
 
 # Apartment 47
 
-![Apartment 47](cover.jpg)
+![Apartment 47](cover.en.jpg)
 
 ### [⬇ Download for Windows](https://github.com/Mavludin/kvartira-47/releases/latest/download/Kvartira47-Windows.zip)
 

@@ -235,3 +235,12 @@ Music
 
 All music in the game is original and synthesized from code. No samples or
 third-party recordings are used.
+
+======================================================================
+Sounds
+======================================================================
+
+The wardrobe creak is "old_wardrobe_open_dry" by perspektywa_tn,
+https://freesound.org/people/perspektywa_tn/sounds/844103/
+released into the public domain under Creative Commons CC0 1.0.
+All other sound effects in the game are synthesized from code.

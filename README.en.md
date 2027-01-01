@@ -8,7 +8,7 @@
 
 ### [▶ Play in your browser](https://mavludin.github.io/kvartira-47/)
 
-A short first-person horror game. Episode 1: "A delivery for you". Six endings. Best at night with headphones.
+A short first-person horror game. Episode 1: "A delivery for you". Two endings. Best at night with headphones.
 
 1. Download the archive and extract all of it (right click, "Extract All").
 2. Run `Kvartira47.exe`. No installation needed.

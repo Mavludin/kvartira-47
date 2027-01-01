@@ -8,7 +8,7 @@
 
 ### [▶ Jugar en el navegador](https://mavludin.github.io/kvartira-47/)
 
-Un juego corto de terror en primera persona. Episodio 1: «Un paquete para usted». Seis finales. Mejor de noche y con auriculares.
+Un juego corto de terror en primera persona. Episodio 1: «Un paquete para usted». Dos finales. Mejor de noche y con auriculares.
 
 1. Descarga el archivo y extráelo entero (clic derecho, "Extraer todo").
 2. Abre `Kvartira47.exe`. No hace falta instalar nada.
